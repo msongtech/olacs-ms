@@ -1,0 +1,111 @@
+/* Shared card skin modeled on the dashboard's Academic Overview metric cards. */
+:root{
+  --dashboard-card-maroon:#6E1F2B;
+  --dashboard-card-gold:#B9902E;
+  --dashboard-card-green:#3F6B4A;
+  --dashboard-card-blue:#4A6FA5;
+  --dashboard-card-red:#9C3B3B;
+  --dashboard-card-purple:#7C5CBF;
+}
+
+#mainArea[data-page] :is(
+  .stat-card,
+  .finance-link-card,
+  .sec-module-card,
+  .sec-report-card,
+  .sec-report-stat-card,
+  .comms-overview-card,
+  .comms-provider-card
+){
+  background:var(--card-dashboard-bg,#FFFDF8);
+  border:1px solid var(--card-dashboard-border,#E7DCC8);
+  border-top:3px solid var(--card-accent,var(--gold));
+  border-radius:var(--radius,14px);
+  box-shadow:var(--shadow);
+}
+
+#mainArea[data-page] .sec-report-stat-card{
+  --card-accent:var(--stat-accent,var(--gold));
+}
+
+#mainArea[data-page] :is(.pa-card,.pa-kpi){
+  border:1px solid var(--pa-line,#E2E8F2);
+  border-top:3px solid var(--card-accent,var(--pa-blue,#2F5FB3));
+  border-radius:var(--radius,14px);
+  box-shadow:var(--shadow);
+}
+
+#mainArea[data-page] .sec-module-card.active{
+  border-color:var(--card-dashboard-border,#E7DCC8);
+  border-top-color:var(--card-accent,var(--gold));
+  box-shadow:0 0 0 2px rgba(110,31,43,.12),var(--shadow);
+}
+
+#mainArea[data-page] .sec-report-card:hover{
+  transform:none;
+  border-color:var(--card-dashboard-border,#E7DCC8);
+  border-top-color:var(--card-accent,var(--gold));
+  box-shadow:var(--shadow);
+}
+
+#mainArea[data-page] :is(.sec-report-card,.sec-report-stat-card)::after{
+  content:none;
+}
+
+#modalCard .subject-edit-card{
+  background:var(--card-dashboard-bg,#FFFDF8);
+  border:1px solid var(--card-dashboard-border,#E7DCC8);
+  border-top:3px solid var(--card-accent,var(--gold));
+  border-radius:var(--radius,14px);
+  box-shadow:var(--shadow);
+}
+
+#mainArea[data-page] .stat-grid > :is(.stat-card:nth-child(6n + 1)),
+#mainArea[data-page] .finance-link-grid > .finance-link-card:nth-child(6n + 1),
+#mainArea[data-page] .sec-module-grid > .sec-module-card:nth-child(6n + 1),
+#mainArea[data-page] .comms-overview-grid > .comms-overview-card:nth-child(6n + 1),
+#mainArea[data-page] .comms-provider-grid > .comms-provider-card:nth-child(6n + 1),
+#modalCard .subject-edit-grid > .subject-edit-card:nth-child(6n + 1){--card-accent:var(--dashboard-card-maroon);}
+
+#mainArea[data-page] .stat-grid > .stat-card:nth-child(6n + 2),
+#mainArea[data-page] .finance-link-grid > .finance-link-card:nth-child(6n + 2),
+#mainArea[data-page] .sec-module-grid > .sec-module-card:nth-child(6n + 2),
+#mainArea[data-page] .comms-overview-grid > .comms-overview-card:nth-child(6n + 2),
+#mainArea[data-page] .comms-provider-grid > .comms-provider-card:nth-child(6n + 2),
+#modalCard .subject-edit-grid > .subject-edit-card:nth-child(6n + 2){--card-accent:var(--dashboard-card-gold);}
+
+#mainArea[data-page] .stat-grid > .stat-card:nth-child(6n + 3),
+#mainArea[data-page] .finance-link-grid > .finance-link-card:nth-child(6n + 3),
+#mainArea[data-page] .sec-module-grid > .sec-module-card:nth-child(6n + 3),
+#mainArea[data-page] .comms-overview-grid > .comms-overview-card:nth-child(6n + 3),
+#mainArea[data-page] .comms-provider-grid > .comms-provider-card:nth-child(6n + 3),
+#modalCard .subject-edit-grid > .subject-edit-card:nth-child(6n + 3){--card-accent:var(--dashboard-card-green);}
+
+#mainArea[data-page] .stat-grid > .stat-card:nth-child(6n + 4),
+#mainArea[data-page] .finance-link-grid > .finance-link-card:nth-child(6n + 4),
+#mainArea[data-page] .sec-module-grid > .sec-module-card:nth-child(6n + 4),
+#mainArea[data-page] .comms-provider-grid > .comms-provider-card:nth-child(6n + 4),
+#modalCard .subject-edit-grid > .subject-edit-card:nth-child(6n + 4){--card-accent:var(--dashboard-card-blue);}
+
+#mainArea[data-page] .stat-grid > .stat-card:nth-child(6n + 5),
+#mainArea[data-page] .finance-link-grid > .finance-link-card:nth-child(6n + 5),
+#mainArea[data-page] .sec-module-grid > .sec-module-card:nth-child(6n + 5),
+#mainArea[data-page] .comms-provider-grid > .comms-provider-card:nth-child(6n + 5),
+#modalCard .subject-edit-grid > .subject-edit-card:nth-child(6n + 5){--card-accent:var(--dashboard-card-red);}
+
+#mainArea[data-page] .stat-grid > .stat-card:nth-child(6n),
+#mainArea[data-page] .finance-link-grid > .finance-link-card:nth-child(6n),
+#mainArea[data-page] .sec-module-grid > .sec-module-card:nth-child(6n),
+#mainArea[data-page] .comms-provider-grid > .comms-provider-card:nth-child(6n),
+#modalCard .subject-edit-grid > .subject-edit-card:nth-child(6n){--card-accent:var(--dashboard-card-purple);}
+
+#mainArea[data-page] .pa-grid > .pa-overview{--card-accent:var(--dashboard-card-maroon);}
+#mainArea[data-page] .pa-grid > .pa-quick{--card-accent:var(--dashboard-card-gold);}
+#mainArea[data-page] .pa-grid > .pa-trend{--card-accent:var(--dashboard-card-green);}
+#mainArea[data-page] .pa-grid > .pa-alerts{--card-accent:var(--dashboard-card-blue);}
+#mainArea[data-page] .pa-grid > .pa-table-card{--card-accent:var(--dashboard-card-red);}
+#mainArea[data-page] .pa-grid > .pa-activity{--card-accent:var(--dashboard-card-purple);}
+#mainArea[data-page] .pa-kpis > .pa-kpi:nth-child(4n + 1){--card-accent:var(--dashboard-card-maroon);}
+#mainArea[data-page] .pa-kpis > .pa-kpi:nth-child(4n + 2){--card-accent:var(--dashboard-card-gold);}
+#mainArea[data-page] .pa-kpis > .pa-kpi:nth-child(4n + 3){--card-accent:var(--dashboard-card-green);}
+#mainArea[data-page] .pa-kpis > .pa-kpi:nth-child(4n){--card-accent:var(--dashboard-card-blue);}

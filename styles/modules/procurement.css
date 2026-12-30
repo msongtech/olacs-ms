@@ -1,0 +1,121 @@
+.procurement-tabs{
+  display:flex;
+  gap:6px;
+  flex-wrap:wrap;
+  margin-bottom:16px;
+}
+.procurement-tab{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:8px;
+  color:var(--ink-soft);
+  cursor:pointer;
+  font-size:12px;
+  padding:8px 12px;
+}
+.procurement-tab.active{
+  background:var(--maroon);
+  border-color:var(--maroon-deep);
+  color:#fff;
+  font-weight:600;
+}
+.procurement-stat-grid{
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+}
+.procurement-kpi{
+  border-top:3px solid #4A6FA5;
+}
+.procurement-kpi .value{
+  font-size:19px;
+}
+.procurement-panel-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:12px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+.procurement-flow{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:10px;
+}
+.procurement-flow div,
+.procurement-action-grid button{
+  min-height:58px;
+}
+.procurement-flow div{
+  background:var(--cream);
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:12px;
+}
+.procurement-flow b{
+  color:var(--maroon-deep);
+  display:block;
+  font-family:'Fraunces',serif;
+  font-size:22px;
+  line-height:1;
+  margin-bottom:5px;
+}
+.procurement-flow span{
+  color:var(--ink-soft);
+  font-size:11px;
+}
+.procurement-action-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.procurement-item-head,
+.procurement-item-row{
+  display:grid;
+  grid-template-columns:1.6fr .45fr .65fr;
+  gap:8px;
+  align-items:center;
+}
+.procurement-item-head{
+  color:var(--ink-soft);
+  font-size:10.5px;
+  font-weight:700;
+  letter-spacing:.06em;
+  margin-bottom:6px;
+  text-transform:uppercase;
+}
+.procurement-item-row{
+  margin-bottom:7px;
+}
+.procurement-item-row input{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:8px;
+  color:var(--ink);
+  font-size:12px;
+  padding:7px 8px;
+  width:100%;
+}
+.procurement-error{
+  background:#FBE7E7;
+  border:1px solid #E7B5B5;
+  border-radius:8px;
+  color:#7A2020;
+  font-size:12px;
+  margin-top:10px;
+  padding:9px 10px;
+}
+@media (max-width:720px){
+  .procurement-action-grid{
+    grid-template-columns:1fr;
+  }
+  .procurement-item-head{
+    display:none;
+  }
+  .procurement-item-row{
+    grid-template-columns:1fr;
+    background:var(--cream);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:9px;
+  }
+}

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: olacs-ms
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        value: https://kfmvsjugtuyhbidhbijm.supabase.co
+      - key: NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+        value: sb_publishable_JvZ7rkpu6sGvzii3vKM1Lw_iAy756Dm
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false

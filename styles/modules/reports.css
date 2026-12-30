@@ -1,0 +1,6 @@
+@media print{
+  .rc-table thead{display:table-header-group;}
+  .rc-table tbody{display:table-row-group;}
+  .rc-table tr{break-inside:avoid;page-break-inside:avoid;}
+  .rc-table th{position:static;}
+}

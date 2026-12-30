@@ -1,0 +1,21 @@
+.storage-settings-note{margin-top:10px;padding:9px 11px;border-left:3px solid var(--gold);background:var(--paper-soft,#faf7f0);color:var(--ink-soft);font-size:11px;line-height:1.45;}
+.role-module-filterbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0;}
+.role-module-search{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink-soft);}
+.role-module-search input{min-width:220px;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--ink);}
+.role-column-picker{position:relative;}
+.role-column-picker summary{cursor:pointer;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:var(--paper);font-size:12px;color:var(--ink);}
+.role-column-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:5px 10px;max-height:220px;overflow:auto;min-width:320px;padding:10px;margin-top:5px;border:1px solid var(--line);border-radius:8px;background:var(--paper);box-shadow:var(--shadow);}
+.role-column-options label{display:flex;align-items:center;gap:7px;font-size:11.5px;}
+.role-column-options input{margin:0;accent-color:var(--gold);}
+.role-column-actions{display:flex;gap:6px;margin-top:6px;}
+.role-module-match-count{margin-left:auto;font-size:11.5px;color:var(--ink-soft);}
+.settings-role-table-wrap{max-height:65vh;overflow:auto;overscroll-behavior:contain;}
+.settings-role-table{border-collapse:separate;border-spacing:0;min-width:max-content;width:100%;}
+.settings-role-table thead th{position:sticky;top:0;z-index:20;white-space:nowrap;}
+.settings-role-table tr>:first-child{position:sticky;left:0;z-index:10;min-width:220px;background:var(--paper);box-shadow:2px 0 4px rgba(0,0,0,.06);}
+.settings-role-table thead tr>:first-child{z-index:30;background:var(--maroon-deep);color:#F1E3D3;}
+@media(max-width:680px){.role-module-search{width:100%;align-items:flex-start;flex-direction:column;gap:5px}.role-module-search input{width:100%;box-sizing:border-box;min-width:0}.role-column-options{min-width:min(320px,calc(100vw - 48px))}.role-module-match-count{margin-left:0}}
+.appearance-table-controls{margin:10px 0 4px;}
+.appearance-range-control{display:grid;grid-template-columns:minmax(130px,1fr) 60px;align-items:center;gap:10px;}
+.appearance-range-control input[type=range]{width:100%;accent-color:var(--maroon);}
+.appearance-range-control output{min-width:56px;text-align:right;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:var(--maroon-deep);}

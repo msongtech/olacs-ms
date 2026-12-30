@@ -1,0 +1,31 @@
+/* Attendance history and selection-aware analytics controls */
+#mainArea[data-page="attendance"] .att-period-filter{display:flex;align-items:center;gap:6px;color:var(--ink-soft);font-size:11.5px;}
+#mainArea[data-page="attendance"] .att-period-filter select,
+#mainArea[data-page="attendance"] .att-history-tools input,
+#mainArea[data-page="attendance"] .att-history-tools select{padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--ink);font:inherit;}
+#mainArea[data-page="attendance"] .att-history-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0;}
+#mainArea[data-page="attendance"] .att-history-tools input[type="search"]{min-width:180px;}
+#mainArea[data-page="attendance"] .att-history-tools label{display:flex;gap:5px;align-items:center;color:var(--ink-soft);font-size:11.5px;}
+#mainArea[data-page="attendance"] .att-pupil-selection{margin-top:12px;border-top:1px solid var(--line);padding-top:10px;}
+#mainArea[data-page="attendance"] .att-pupil-picker{margin:0 0 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);}
+#mainArea[data-page="attendance"] .att-pupil-picker>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;cursor:pointer;color:var(--ink);font-size:12px;font-weight:700;}
+#mainArea[data-page="attendance"] .att-pupil-picker>summary span{color:var(--ink-soft);font-size:11px;font-weight:500;}
+#mainArea[data-page="attendance"] .att-pupil-picker-body{padding:0 10px 10px;}
+#mainArea[data-page="attendance"] .att-pupil-picker-body>input{width:100%;margin-bottom:8px;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--ink);}
+#mainArea[data-page="attendance"] .att-pupil-picker-options{max-height:210px;overflow:auto;border:1px solid var(--line);border-radius:7px;}
+#mainArea[data-page="attendance"] .att-pupil-picker-options label{display:flex;align-items:center;gap:8px;padding:7px 9px;border-bottom:1px solid var(--line);cursor:pointer;font-size:12px;}
+#mainArea[data-page="attendance"] .att-pupil-picker-options label:last-child{border-bottom:0;}
+#mainArea[data-page="attendance"] .att-pupil-picker-options label:hover{background:rgba(185,144,46,.08);}
+#mainArea[data-page="attendance"] .att-pupil-picker-options label span{display:flex;align-items:center;justify-content:space-between;flex:1;gap:10px;}
+#mainArea[data-page="attendance"] .att-pupil-picker-options small{color:var(--ink-soft);font-size:10px;}
+#mainArea[data-page="attendance"] .att-pupil-selection .table-wrap{max-height:260px;overflow:auto;}
+#mainArea[data-page="attendance"] .att-pupil-selection table{margin:0;}
+#mainArea[data-page="attendance"] .att-pupil-selection [data-att-pupil-row][hidden]{display:none;}
+#mainArea[data-page="attendance"] .att-pupil-picker-options [data-att-pupil-option][hidden]{display:none;}
+#mainArea[data-page="attendance"] .att-period-counts{grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0;}
+#mainArea[data-page="attendance"] button:disabled{opacity:.5;cursor:not-allowed;}
+@media(max-width:760px){
+  #mainArea[data-page="attendance"] .att-history-tools>*{max-width:100%;}
+  #mainArea[data-page="attendance"] .att-history-tools input[type="search"]{min-width:140px;flex:1;}
+  #mainArea[data-page="attendance"] .att-period-counts{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
